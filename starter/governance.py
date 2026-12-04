@@ -84,6 +84,8 @@ def classify_columns(samples: dict[str, list[str | None]],
             for u in usable:
                 if detect_pii(u): pii_detected += 1
 
+    return result
+
 
 
 
