@@ -1,0 +1,20 @@
+{
+  "minor_rename": {
+    "decision": "BLOCK",
+    "reason": "BREAKING_REQUIRES_MAJOR",
+    "fixture_check": "SKIPPED",
+    "changes": []
+  },
+  "major_unapproved": {
+    "decision": "BLOCK",
+    "reason": "MISSING_CONSUMER_APPROVAL",
+    "fixture_check": "SKIPPED",
+    "changes": []
+  },
+  "major_approved": {
+    "decision": "PASS",
+    "reason": "MIGRATION_VERIFIED",
+    "fixture_check": "PASS",
+    "changes": []
+  }
+}

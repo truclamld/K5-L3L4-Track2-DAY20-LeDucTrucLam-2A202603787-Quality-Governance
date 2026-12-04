@@ -6,12 +6,18 @@ from lib.vn_codes import PROVINCE_CODES
 
 # Mẫu email cấp sẵn. Mẫu điện thoại và CCCD viết theo bảng trong docs/POLICY.md.
 _EMAIL = r"[A-Za-z0-9!#$%&'*+/=?^_\x60{|}~-]+(?:\.[A-Za-z0-9!#$%&'*+/=?^_\x60{|}~-]+)*@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,63}"
+_PHONE = r"(?:0|\+84)[ .-]?[35789](?:[ .-]?\d){8}"
+_NID = r"[0-9]{12}"
 
 # Câu lệnh cố định của PEP. Tham số duy nhất là vùng lấy từ Decision.
 _QUERY = ("SELECT order_id, region, order_status, amount_vnd, masked_email, delivery_note "
           "FROM serving.orders_agent WHERE region = ? ORDER BY order_id")
 
-
+_RE_LIST = {
+    "EMAIL": re.compile(_EMAIL),
+    "PHONE": re.compile(_PHONE),
+    "NID": re.compile(_NID),
+}
 
 def detect_pii(value: str | None) -> PiiType | None:
     """Nhận một giá trị chuỗi hoặc None.
@@ -21,7 +27,11 @@ def detect_pii(value: str | None) -> PiiType | None:
 
     Khi bị kẹt, xem docs/PSEUDOCODE.md và Ch7 s67–s82 và s97.
     """
-    raise NotImplementedError("TODO CP5: detect_pii")
+    if value is None: return None
+    if _RE_LIST["PHONE"].fullmatch(value.strip()): return "PHONE"
+    elif _RE_LIST["EMAIL"].fullmatch(value.strip()): return "EMAIL"
+    elif _RE_LIST["NID"].fullmatch(value.strip()) and value.strip()[:3] in PROVINCE_CODES: return "NATIONAL_ID"
+    else: return None
 
 
 def find_pii_spans(text: str) -> list[PiiSpan]:
@@ -32,7 +42,24 @@ def find_pii_spans(text: str) -> list[PiiSpan]:
 
     Khi bị kẹt, xem docs/PSEUDOCODE.md và Ch7 s67–s82 và s97.
     """
-    raise NotImplementedError("TODO CP5: find_pii_spans")
+
+    span_list: list[PiiSpan] = []
+
+    for match in _RE_LIST.find:
+        start, end = match.span()
+        span_list.append(PiiSpan(match.start(), match.end(), _EMAIL))
+
+    for match in re.finditer(_PHONE, text):
+        start, end = match.span()
+        span_list.append(PiiSpan(match.start(), match.end(), _PHONE))
+
+    for match in re.finditer(_NID, text):
+        start, end = match.span()
+        span_list.append(PiiSpan(match.start(), match.end(), _NID))
+
+    return span_list
+
+
 
 
 def classify_columns(samples: dict[str, list[str | None]],
@@ -45,7 +72,20 @@ def classify_columns(samples: dict[str, list[str | None]],
 
     Khi bị kẹt, xem docs/PSEUDOCODE.md và Ch7 s67–s82 và s97.
     """
-    raise NotImplementedError("TODO CP5: classify_columns")
+    result: dict[str, Classification] = {}
+
+    for col in samples:
+        usable = [value for value in samples[col] if value is not None and value.strip()]
+        if not(usable):
+            result[col] = Classification("restricted")
+            continue
+        else:
+            pii_detected = 0
+            for u in usable:
+                if detect_pii(u): pii_detected += 1
+
+
+
 
 
 def decide(principal: Principal | None, request: AccessRequest) -> Decision:

@@ -1,260 +1,260 @@
 {
   "lab": "t2d20",
   "version": "1.0.0",
-  "commit": "0000000000000000000000000000000000000000",
+  "commit": "8cb08b33cda8098825e697db7deecd354af8515b",
   "mode": "public",
   "llm_mode": "mock",
   "checks": [
     {
       "id": "R1.q01",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.q02",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.q03",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.q04",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.q05",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.q06",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 2
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R1.actions",
       "rubric_row": "R1",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 2
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/quality.json"
     },
     {
       "id": "R2.bronze",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 4.0,
       "max_points": 4,
       "measured": {
-        "pass": 0,
-        "fail": 3,
+        "pass": 3,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 3
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.replay",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 3.0,
       "max_points": 3,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.conflict",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 4.0,
       "max_points": 4,
       "measured": {
-        "pass": 0,
-        "fail": 3,
+        "pass": 3,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 3
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.groups",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 4.0,
       "max_points": 4,
       "measured": {
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 1
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.pointer",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 2
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.publish",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 1.0,
       "max_points": 1,
       "measured": {
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 2
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/gate.json"
     },
     {
       "id": "R2.integration",
       "rubric_row": "R2",
-      "status": "fail",
-      "points": 0.0,
+      "status": "pass",
+      "points": 2.0,
       "max_points": 2,
       "measured": {
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "error": 0,
         "skip": 0
       },
       "expected": {
         "pass": 2
       },
-      "reason": "Có phép kiểm chưa đạt",
+      "reason": "Các phép kiểm đạt",
       "evidence": "results/integration.json"
     },
     {
@@ -655,6 +655,6 @@
     }
   ],
   "rule_violations": [],
-  "d_points": 0.0,
+  "d_points": 34.0,
   "d_max": 85
 }
